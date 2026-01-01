@@ -1,0 +1,107 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body & Font */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Navigation */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #ffffffee;
+  padding: 15px 20px;
+  display: flex;
+  gap: 20px;
+  z-index: 1000;
+  border-bottom: 1px solid #ccc;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #0077cc;
+}
+
+/* Sections */
+section {
+  min-height: 100vh;
+  padding: 100px 20px 50px 20px;
+}
+
+/* Landing Section */
+#landing {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f2f2f2;
+  text-align: center;
+}
+
+.landing-links {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.landing-links .btn {
+  padding: 15px 25px;
+  background: #0077cc;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.landing-links .btn:hover {
+  background: #005fa3;
+}
+
+/* Engineering Section */
+#engineering {
+  background: #ffffff;
+}
+
+#engineering h1 {
+  margin-bottom: 20px;
+}
+
+/* Portfolio Section */
+#portfolio {
+  background: #f9f9f9;
+}
+
+#portfolio h1 {
+  margin-bottom: 20px;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.art-piece {
+  flex: 1 1 calc(33% - 20px);
+  min-width: 150px;
+  height: 150px;
+  background: #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
